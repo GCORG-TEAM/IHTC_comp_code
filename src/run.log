@@ -1,0 +1,293 @@
+nohup: ignoring input
+
+Starting to solve m01
+
+Starting to solve m02
+
+Starting to solve m04
+
+Starting to solve m03
+
+Starting to solve m06
+
+Starting to solve m05
+Finished solving m03
+
+
+Starting to solve m07
+Finished solving m04
+
+
+Starting to solve m08
+Finished solving m01
+
+
+Starting to solve m09
+Finished solving m02
+
+
+Starting to solve m10
+Finished solving m05
+
+
+Starting to solve m11
+Finished solving m06
+
+
+Starting to solve m12
+Finished solving m07
+
+
+Starting to solve m13
+Finished solving m10
+
+
+Starting to solve m14
+Finished solving m08
+
+
+Starting to solve m15
+Finished solving m09
+
+
+Starting to solve m16
+Finished solving m12
+
+
+Starting to solve m17
+Finished solving m11
+
+
+Starting to solve m18
+Finished solving m14
+
+
+Starting to solve m19
+Finished solving m16
+
+
+Starting to solve m20
+Finished solving m13
+
+
+Starting to solve m21
+Finished solving m17
+
+
+Starting to solve m22
+Finished solving m15
+
+
+Starting to solve m23
+Finished solving m18
+
+
+Starting to solve m24
+Finished solving m19
+
+
+Starting to solve m25
+Finished solving m21
+
+
+Starting to solve m26
+Finished solving m20
+
+
+Starting to solve m27
+Finished solving m22
+
+
+Starting to solve m28
+bash: line 7: 1849716 Killed                  python3 solver/BigModel/model1.py "$file" > "$outdir/solver.log" 2>&1
+Finished solving m25
+
+
+Starting to solve m29
+bash: line 7: 1849693 Killed                  python3 solver/BigModel/model1.py "$file" > "$outdir/solver.log" 2>&1
+Finished solving m24
+
+
+Starting to solve m30
+Finished solving m23
+
+Finished solving m27
+
+bash: line 7: 1849728 Killed                  python3 solver/BigModel/model1.py "$file" > "$outdir/solver.log" 2>&1
+Finished solving m26
+
+bash: line 7: 1849741 Killed                  python3 solver/BigModel/model1.py "$file" > "$outdir/solver.log" 2>&1
+Finished solving m28
+
+bash: line 7: 1849773 Killed                  python3 solver/BigModel/model1.py "$file" > "$outdir/solver.log" 2>&1
+Finished solving m30
+
+bash: line 7: 1849766 Killed                  python3 solver/BigModel/model1.py "$file" > "$outdir/solver.log" 2>&1
+Finished solving m29
+
+
+Starting to solve test03
+
+Starting to solve test02
+
+Starting to solve test05
+
+Starting to solve test06
+
+Starting to solve test01
+
+Starting to solve test04
+Finished solving test03
+
+
+Starting to solve test07
+Finished solving test01
+
+
+Starting to solve test08
+Finished solving test02
+
+
+Starting to solve test09
+Finished solving test05
+
+
+Starting to solve test10
+Finished solving test04
+
+Finished solving test06
+
+Finished solving test07
+
+Finished solving test08
+
+Finished solving test09
+
+Finished solving test10
+
+
+Starting to solve i01
+
+Starting to solve i02
+
+Starting to solve i03
+
+Starting to solve i05
+
+Starting to solve i04
+
+Starting to solve i06
+Finished solving i01
+
+
+Starting to solve i07
+Finished solving i03
+
+Finished solving i02
+
+
+Starting to solve i08
+
+Starting to solve i09
+Finished solving i04
+
+
+Starting to solve i10
+Finished solving i06
+
+
+Starting to solve i11
+Finished solving i05
+
+
+Starting to solve i12
+Finished solving i07
+
+
+Starting to solve i13
+Finished solving i09
+
+
+Starting to solve i14
+Finished solving i10
+
+
+Starting to solve i15
+Finished solving i12
+
+
+Starting to solve i16
+Finished solving i11
+
+
+Starting to solve i17
+Finished solving i08
+
+
+Starting to solve i18
+Finished solving i13
+
+
+Starting to solve i19
+Finished solving i15
+
+
+Starting to solve i20
+Finished solving i14
+
+
+Starting to solve i21
+Finished solving i16
+
+
+Starting to solve i22
+Finished solving i18
+
+
+Starting to solve i23
+Finished solving i17
+
+
+Starting to solve i24
+Finished solving i20
+
+
+Starting to solve i25
+bash: line 7: 1855130 Killed                  python3 solver/BigModel/model1.py "$file" > "$outdir/solver.log" 2>&1
+Finished solving i21
+
+
+Starting to solve i26
+bash: line 7: 1855122 Killed                  python3 solver/BigModel/model1.py "$file" > "$outdir/solver.log" 2>&1
+Finished solving i19
+
+
+Starting to solve i27
+Finished solving i22
+
+
+Starting to solve i28
+bash: line 7: 1855160 Killed                  python3 solver/BigModel/model1.py "$file" > "$outdir/solver.log" 2>&1
+Finished solving i23
+
+
+Starting to solve i29
+bash: line 7: 1855215 Killed                  python3 solver/BigModel/model1.py "$file" > "$outdir/solver.log" 2>&1
+Finished solving i24
+
+
+Starting to solve i30
+Finished solving i25
+
+bash: line 7: 1855329 Killed                  python3 solver/BigModel/model1.py "$file" > "$outdir/solver.log" 2>&1
+Finished solving i26
+
+bash: line 7: 1855386 Killed                  python3 solver/BigModel/model1.py "$file" > "$outdir/solver.log" 2>&1
+Finished solving i27
+
+Finished solving i28
+
+Finished solving i29
+
+Finished solving i30
+
